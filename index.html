@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalStorage Практика</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Домашнее задание: LocalStorage</h1>
+    
+    <!-- Часть 1: Теоретическая -->
+    <section class="task">
+        <h2>📚 Теоретическая часть</h2>
+        <div id="theoryAnswers">
+            <!-- Ответы появятся здесь -->
+        </div>
+    </section>
+    
+    <!-- Задание 1: Счётчик посещений -->
+    <section class="task">
+        <h2>1. Счётчик посещений</h2>
+        <div id="visitCounter">Загрузка...</div>
+    </section>
+    
+    <!-- Задание 2: Любимая цитата -->
+    <section class="task">
+        <h2>2. Любимая цитата</h2>
+        <input type="text" id="quoteInput" placeholder="Введите вашу любимую цитату">
+        <button onclick="saveQuote()">Сохранить цитату</button>
+        <button onclick="clearQuote()">Удалить цитату</button>
+        <div id="savedQuote"></div>
+    </section>
+    
+    <!-- Задание 3: Мини-приложение «Заметки» -->
+    <section class="task">
+        <h2>3. Мини-приложение «Заметки»</h2>
+        <div class="notes-app">
+            <input type="text" id="noteInput" placeholder="Введите новую заметку">
+            <button onclick="addNote()">Добавить заметку</button>
+            <ul id="notesList"></ul>
+        </div>
+    </section>
+    
+    <!-- Задание 4: Переключатель темы -->
+    <section class="task">
+        <h2>4. Переключатель темы</h2>
+        <button onclick="setTheme('light')">🌞 Светлая тема</button>
+        <button onclick="setTheme('dark')">🌙 Тёмная тема</button>
+        <div>Текущая тема: <span id="currentTheme"></span></div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
